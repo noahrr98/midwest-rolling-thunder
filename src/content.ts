@@ -224,6 +224,18 @@ export const events: Event[] = [
     tag: 'Members',
     cost: 'Members only',
   },
+  {
+    id: 'pay-it-forward-2026-12',
+    title: 'Pay it forward',
+    date: '2026-12-19',
+    time: '10:00 AM to 12:00 PM',
+    location: 'Price Chopper',
+    city: 'Pleasant Hill, MO',
+    blurb:
+      'We will be at the Price Chopper in Pleasant Hill paying it forward for shoppers this holiday season. Stop by and say hello.',
+    tag: 'Pay it forward',
+    cost: 'Free',
+  },
 ]
 
 /* ---------------------------------------------------------------------------
