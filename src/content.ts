@@ -212,6 +212,30 @@ export const events: Event[] = [
     tag: 'Memorial',
     cost: 'Free',
   },
+  {
+    id: 'christmas-party-2026',
+    title: 'Christmas party',
+    date: '2026-12-12',
+    time: '4:00 PM',
+    location: 'Clubhouse, 305 SW State Rte 7',
+    city: 'Pleasant Hill, MO',
+    blurb:
+      'Our members Christmas party at the clubhouse. It is a potluck, so bring a dish to share. We are also doing a white elephant gift exchange: bring one wrapped gift worth about $30.',
+    tag: 'Members',
+    cost: 'Members only',
+  },
+  {
+    id: 'pay-it-forward-2026-12',
+    title: 'Pay it forward',
+    date: '2026-12-19',
+    time: '10:00 AM to 12:00 PM',
+    location: 'Price Chopper',
+    city: 'Pleasant Hill, MO',
+    blurb:
+      'We are taking the money raised at the Thanksgiving boot drive and buying gift cards for families at the Price Chopper in Pleasant Hill. Stop by and say hello.',
+    tag: 'Pay it forward',
+    cost: 'Free',
+  },
 ]
 
 /* ---------------------------------------------------------------------------
