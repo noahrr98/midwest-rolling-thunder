@@ -212,6 +212,18 @@ export const events: Event[] = [
     tag: 'Memorial',
     cost: 'Free',
   },
+  {
+    id: 'christmas-party-2026',
+    title: 'Christmas party',
+    date: '2026-12-12',
+    time: '4:00 PM',
+    location: 'Clubhouse, 305 SW State Rte 7',
+    city: 'Pleasant Hill, MO',
+    blurb:
+      'Our members Christmas party at the clubhouse. It is a potluck, so bring a dish to share. We are also doing a white elephant gift exchange: bring one wrapped gift worth about $30.',
+    tag: 'Members',
+    cost: 'Members only',
+  },
 ]
 
 /* ---------------------------------------------------------------------------
