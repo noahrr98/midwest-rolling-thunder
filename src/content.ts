@@ -232,7 +232,7 @@ export const events: Event[] = [
     location: 'Price Chopper',
     city: 'Pleasant Hill, MO',
     blurb:
-      'We will be at the Price Chopper in Pleasant Hill paying it forward for shoppers this holiday season. Stop by and say hello.',
+      'We are taking the money raised at the Thanksgiving boot drive and buying gift cards for families at the Price Chopper in Pleasant Hill. Stop by and say hello.',
     tag: 'Pay it forward',
     cost: 'Free',
   },
